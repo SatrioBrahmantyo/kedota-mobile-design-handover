@@ -16,7 +16,6 @@ Dokumen ini mencakup **165 variabel lokal Hi-Fi** (tidak termasuk *Color Palette
 ---
 
 ## 1. Color Palette (Hi-Fi)
-Sumber: Variable Collection **`Color Pallete Hi-FI`**.
 
 ### Primary Scale (Teal)
 | Token di Figma | Hex | Flutter (`Color`) |
@@ -54,7 +53,6 @@ Sumber: Variable Collection **`Color Pallete Hi-FI`**.
 | `Background & Surface/Text Disable` | `#A2ACAB` | `Color(0xFFA2ACAB)` |
 
 ### Status Colors
-Nama lengkap di Figma mengikuti pola `Status/<grup>/<peran>` (catatan: di Figma grup Success tertulis `Succes`).
 
 | Status | `Base` | `Text` | `Background` |
 | :--- | :--- | :--- | :--- |
@@ -64,7 +62,6 @@ Nama lengkap di Figma mengikuti pola `Status/<grup>/<peran>` (catatan: di Figma 
 | **Info** | `#4A90D9` | `#2E6CA8` | `#E9F2FB` |
 
 ### Membership Tiers
-Gunakan alias semantik `Membership/…` pada implementasi UI. Token `Palette/Membership/…` menyimpan nilai dasarnya.
 
 | Alias Semantik | Token Dasar | Hex | Flutter (`Color`) |
 | :--- | :--- | :--- | :--- |
@@ -88,7 +85,6 @@ Gunakan alias semantik `Membership/…` pada implementasi UI. Token `Palette/Mem
 ---
 
 ## 2. Typography
-Sumber: Variable Collection **`Typography`** (82 tokens) & **Local Text Styles** (51 styles).
 
 ### Font Family
 | Token | Font Family | Catatan |
@@ -136,7 +132,6 @@ Sumber: Variable Collection **`Typography`** (82 tokens) & **Local Text Styles**
 ---
 
 ## 3. Spacing (`Space`)
-Sumber: Variable Collection **`Space`** (16 tokens).
 
 | Token | Value | Penggunaan Umum di Hi-Fi |
 | :--- | ---: | :--- |
@@ -159,8 +154,7 @@ Sumber: Variable Collection **`Space`** (16 tokens).
 
 ---
 
-## 4. Sizing (`Size`)
-Sumber: Variable Collection **`Size`** (11 tokens — ukuran ikon, avatar, elemen kecil).
+## 4. Sizing (`Size`) (ukuran ikon, avatar, elemen kecil).
 
 | Token | Value |
 | :--- | ---: |
@@ -179,7 +173,6 @@ Sumber: Variable Collection **`Size`** (11 tokens — ukuran ikon, avatar, eleme
 ---
 
 ## 5. Border Radius (`Radius`)
-Sumber: Variable Collection **`Radius`** (11 tokens).
 
 | Token | Value | Penggunaan Umum di Hi-Fi |
 | :--- | ---: | :--- |
